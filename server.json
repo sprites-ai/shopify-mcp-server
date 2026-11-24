@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "websiteUrl": "https://www.sprites.ai/mcp/shopify",
   "repository": {
-    "url": "https://github.com/sprites-mcp/shopify-mcp-server",
+    "url": "https://github.com/sprites-ai/shopify-mcp-server",
     "source": "github"
   },
   "icons": [
